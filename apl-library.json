@@ -3,7 +3,7 @@
  "package": "loralib",
  "version": "1.0.0",
  "title": "مكتبة loralib للغة APL",
- "description": "مكتبة loralib للغة APL. كلمات عربية للغة APL تلف حزمة loralib.",
+ "description": "التكيّف منخفض الرتبة لنماذج PyTorch بأسماء عربية: طبقات الالتفاف المختلفة.",
  "entry": "loralib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
